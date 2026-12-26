@@ -1,0 +1,17 @@
+09:07:58.124  baseline ok: watching 202 stable addresses in bank 05 and 256 in bank 02
+09:07:58.543  B5 21  ->  no answer
+09:07:59.024    memory unchanged
+09:07:59.430  B5 22  ->  no answer
+09:07:59.878    memory unchanged
+09:08:00.304  B5 24  ->  no answer
+09:08:00.761    memory unchanged
+09:08:01.174  B5 25  ->  no answer
+09:08:01.628    memory unchanged
+09:08:02.040  B5 26  ->  no answer
+09:08:02.514    memory unchanged
+09:08:02.918  B5 27  ->  no answer
+09:08:03.375    memory unchanged
+09:08:03.785  B5 28  ->  no answer
+09:08:04.237    memory unchanged
+09:08:04.646  B5 2F  ->  no answer
+09:08:05.118    STOP: stable memory changed: 05@02 08->00

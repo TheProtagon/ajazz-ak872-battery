@@ -1,0 +1,8 @@
+complete dumps: 422
+00-00-00-00-00-00-00   seen 34x, different counters: 18
+02-00-00-00-00-00-00   seen 35x, different counters: 18
+1B-KK-KK-KK-KK-KK-KK   seen 23x, different counters: 1
+43-00-00-00-00-00-00   seen 151x, different counters: 12
+43-00-00-50-FC-50-02   seen 2x, different counters: 1
+43-00-FC-00-00-00-00   seen 3x, different counters: 1
+43-00-FC-50-FC-50-02   seen 174x, different counters: 15
